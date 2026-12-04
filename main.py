@@ -1,32 +1,3 @@
-from dataclasses import dataclass, field
-from drafter import (
-    route,
-    start_server,
-    set_website_title,
-    set_site_information,
-    hide_debug_information,
-    set_website_framed,
-    Page,
-    TextBox,
-    CheckBox,
-    Button,
-    Row,
-    Header,
-    Text,
-    LineBreak,
-)
-
-set_website_title("AFROTC Flight Drill Evaluation (FDE) Game")
-set_site_information(
-    author="Viviana Wright",
-    description="AFROTC FDE game to train cadets.",
-    sources="DAFPAM 34-1203.",
-    planning=["Message_to_the_TA.pdf", "Final_Project_1_Design.pdf", "Final_Project_0_Pick_a_Problem.pdf", "Final_Project_3_Feedback.pdf", "Final_Project_4_Update.pdf"],
-    links=["https://github.com/viviiswright/AFROTC-FDE-1"],
-)
-set_website_framed(False)
-
-
 from dataclasses import dataclass
 from drafter import (
     route,
@@ -53,8 +24,8 @@ set_site_information(
     author="Viviana Wright",
     description="AFROTC FDE game to train cadets.",
     sources="DAFPAM 34-1203.",
-    planning=["Message_to_the_TA.pdf", "Final_Project_1_Design.pdf", "Final_Project_0_Pick_a_Problem.pdf"],
-    links=["https://github.com/viviiswright/your-repository"],
+    planning=["Message_to_the_TA.pdf", "Final_Project_1_Design.pdf", "Final_Project_0_Pick_a_Problem.pdf", "Final_Project_3_Feedback.pdf", "Final_Project_4_Update.pdf"],
+    links=["https://github.com/viviiswright/AFROTC-FDE-1"],
 )
 set_website_framed(False)
 
